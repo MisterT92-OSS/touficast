@@ -62,7 +62,7 @@ class Activation:
                 "ignore-auto-dns": v("b", True), "ignore-auto-routes": v("b", True),
                 "dhcp-timeout": v("i", 2**31 - 1)} if client else rien
         reglages = {
-            "connection": {"id": v("s", "Écran TV (temporaire)"), "type": v("s", "wifi-p2p"),
+            "connection": {"id": v("s", "TouFiCast (temporaire)"), "type": v("s", "wifi-p2p"),
                            "uuid": v("s", str(uuid.uuid4())), "autoconnect": v("b", False)},
             "wifi-p2p": {"peer": v("s", self._mac), "wfd-ies": v("ay", self._wfd)},
             "ipv4": ipv4, "ipv6": rien}

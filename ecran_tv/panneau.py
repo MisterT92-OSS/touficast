@@ -16,7 +16,7 @@ from .session import Session
 
 class Panneau(Adw.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title="Diffuser", default_width=380,
+        super().__init__(application=app, title="TouFiCast", default_width=380,
                          default_height=420, resizable=False)
         self._teles = None
         self._liste = Gtk.ListBox(selection_mode=Gtk.SelectionMode.NONE,

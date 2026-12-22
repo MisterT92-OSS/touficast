@@ -1,4 +1,8 @@
-# Écran TV
+# TouFiCast
+
+> *« Salem, World! »*
+>
+> Tou**Fi** + Wi-**Fi** + **Cast** : le premier `Hello, World!` qui s'affiche sur la télé.
 
 L'équivalent de **Windows+K** pour Debian (GNOME ou KDE Plasma) : étend le bureau, avec le son,
 sur une TV ou un écran sans fil **Miracast**.
@@ -20,15 +24,17 @@ L'encodage utilise la carte graphique (Intel, AMD ou NVIDIA) si possible, sinon 
 
 ## Installation
 
-    sudo apt install ./ecran-tv_VERSION_amd64.deb
-    ecran-tv --raccourci     # GNOME : ouvre le panneau avec Windows+K
+    sudo apt install ./touficast_VERSION_amd64.deb
+    touficast --raccourci    # GNOME : ouvre le panneau avec Windows+K
 
 Mettez l'écran en mode « Recopie d'écran » (Screen Mirroring), appuyez sur
 Windows+K, puis choisissez-le. La connexion prend de 8 à 35 secondes.
 
 Sous KDE, le paquet demande Windows+K (non vérifié) ; sinon, ajoutez le raccourci à la main.
 
-Désinstallation : `sudo apt remove ecran-tv`
+Désinstallation : `sudo apt remove touficast`
+
+Anciennement `ecran-tv` : le nouveau paquet le remplace en gardant les réglages.
 
 ## Compatibilité
 
